@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/math_exercise"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:background="@color/material_dynamic_neutral20"
+        />
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="5dp">
+
+        <Button
+            android:layout_width="0dp"
+            android:id="@+id/mygame"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="@string/my_game"
+            />
+
+        <Button
+            android:layout_width="0dp"
+            android:id="@+id/profil"
+            android:layout_height="70dp"
+            android:layout_weight="1"
+            android:text="@string/my_profile"
+            />
+    </LinearLayout>
+
+    <FrameLayout
+        android:id="@+id/containFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/design_default_color_secondary"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/hello"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@color/design_default_color_secondary"
+                android:gravity="center"
+                android:text="@string/hello_user" />
+
+            <Button
+                android:id="@+id/place"
+                android:layout_width="wrap_content"
+                android:layout_height="70dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:text="דירוג" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/cullenge"
+                    android:layout_width="0dp"
+                    android:layout_height="70dp"
+                    android:layout_weight="1"
+                    android:text="@string/challenge" />
+
+                <Button
+                    android:id="@+id/to20"
+                    android:layout_width="0dp"
+                    android:layout_height="70dp"
+                    android:layout_weight="1"
+                    android:text="@string/multiplication_up_to_20" />
+
+                <Button
+                    android:id="@+id/kefel"
+                    android:layout_width="0dp"
+                    android:layout_height="70dp"
+                    android:layout_weight="1"
+                    android:text="@string/multiplication_table" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvNum1"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:background="@color/design_default_color_secondary"
+                android:gravity="center"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/mult"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:background="@color/design_default_color_secondary"
+                android:gravity="center"
+                android:text="@string/multiply_symbol"
+                android:textSize="40sp" />
+
+            <TextView
+                android:id="@+id/tvNum2"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:background="@color/design_default_color_secondary"
+                android:gravity="center"
+                android:textSize="40sp" />
+
+            <EditText
+                android:id="@+id/answer"
+                android:layout_width="90dp"
+                android:layout_height="90dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:autofillHints="number"
+                android:background="@color/design_default_color_secondary"
+                android:gravity="center"
+                android:hint="@string/answer_hint"
+                android:inputType="number"
+                android:textSize="30sp" />
+
+            <Button
+                android:id="@+id/check"
+                android:layout_width="150dp"
+                android:layout_height="50dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:text="@string/check" />
+
+            <TextView
+                android:id="@+id/sagay"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="5dp"
+                android:background="@color/design_default_color_secondary"
+                android:gravity="center"
+                android:text="@string/zero" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>
